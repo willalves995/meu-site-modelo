@@ -1,0 +1,108 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #f3f4f6;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+.perfil .foto {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+}
+
+h1 {
+  margin: 15px 0 5px;
+}
+
+.subtitulo {
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.menu .aba {
+  background: #0072ff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu .aba:hover,
+.menu .aba.ativa {
+  background: #0059c9;
+}
+
+.conteudo {
+  display: none;
+  padding: 10px 20px;
+}
+
+.conteudo.ativo {
+  display: block;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+.redes a {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  background: #0072ff;
+  color: white;
+  text-decoration: none;
+  width: 200px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.redes a:hover {
+  background: #0059c9;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  .menu {
+    flex-direction: column;
+  }
+}
